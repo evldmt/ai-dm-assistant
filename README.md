@@ -25,3 +25,7 @@ pip install -r requirements.txt
 uvicorn app.main:app --port 8000
 pytest -q              # 87 tests, no network needed
 ```
+
+## Changes
+
+See [CHANGELOG.md](CHANGELOG.md).
